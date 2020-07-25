@@ -1,0 +1,1 @@
+https://github.com/kivy/kivy/wiki/Setting-Up-Kivy-with-various-popular-IDE's
